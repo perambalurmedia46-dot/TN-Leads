@@ -1,0 +1,73 @@
+import { Business, Category } from '../types';
+
+export const categories: Category[] = [
+  { id: 'electrician', name: 'Electrician', icon: 'Zap' },
+  { id: 'plumber', name: 'Plumber', icon: 'Droplets' },
+  { id: 'salon', name: 'Salon', icon: 'Scissors' },
+  { id: 'real-estate', name: 'Real Estate', icon: 'Home' },
+  { id: 'ac-service', name: 'AC Service', icon: 'Wind' },
+  { id: 'cleaning', name: 'Cleaning', icon: 'Sparkles' },
+];
+
+export const businesses: Business[] = [
+  {
+    id: '1',
+    name: 'Senthil Electricals',
+    category: 'electrician',
+    city: 'Chennai',
+    phone: '9876543210',
+    rating: 4.8,
+    reviews: 124,
+    image: 'https://picsum.photos/seed/elec1/400/300',
+  },
+  {
+    id: '2',
+    name: 'Madurai Plumbing Works',
+    category: 'plumber',
+    city: 'Madurai',
+    phone: '9876543211',
+    rating: 4.5,
+    reviews: 89,
+    image: 'https://picsum.photos/seed/plum1/400/300',
+  },
+  {
+    id: '3',
+    name: 'Glow Up Salon',
+    category: 'salon',
+    city: 'Coimbatore',
+    phone: '9876543212',
+    rating: 4.9,
+    reviews: 210,
+    image: 'https://picsum.photos/seed/salon1/400/300',
+  },
+  {
+    id: '4',
+    name: 'TN Realty Experts',
+    category: 'real-estate',
+    city: 'Trichy',
+    phone: '9876543213',
+    rating: 4.2,
+    reviews: 56,
+    image: 'https://picsum.photos/seed/real1/400/300',
+  },
+  {
+    id: '5',
+    name: 'Cool Breeze AC Services',
+    category: 'ac-service',
+    city: 'Salem',
+    phone: '9876543214',
+    rating: 4.7,
+    reviews: 145,
+    image: 'https://picsum.photos/seed/ac1/400/300',
+  },
+  {
+    id: '6',
+    name: 'Kumar Electric Works',
+    category: 'electrician',
+    city: 'Chennai',
+    phone: '9876543215',
+    rating: 4.6,
+    reviews: 78,
+    image: 'https://picsum.photos/seed/elec2/400/300',
+  },
+];
